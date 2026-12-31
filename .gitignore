@@ -1,0 +1,18 @@
+# CDK
+cdk.out/
+cdk.context.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Script output files (--output), may contain real memory IDs and bucket names
+backup_result*.json
+restore_result*.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

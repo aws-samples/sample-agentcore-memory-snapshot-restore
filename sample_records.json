@@ -1,0 +1,5106 @@
+{
+  "description": "Sample memory records for hardware/software procurement use-case with 150 records in German (35), Spanish (40), and English (75) with custom metadata",
+  "actorId": "user-12345",
+  "records": [
+    {
+      "id": 1,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt kabellose Geräte gegenüber kabelgebundenen Geräten, wie z.B. eine kabellose Maus.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "wireless",
+            "mouse",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt E-Mail als Benachrichtigungskanal gegenüber SMS.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "communication"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "email",
+            "notification",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Gemäß der IT-Richtlinie ist das bevorzugte Betriebssystem MacOS gegenüber Windows.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "macos",
+            "policy",
+            "operating-system"
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Für die Anwendung werden die iOS-Versionen iOS24 und iOS25 unterstützt.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "compatibility"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "ios",
+            "mobile",
+            "compatibility"
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt einen 27-Zoll-Monitor gegenüber einem 24-Zoll-Monitor für die Softwareentwicklung.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "display",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt mechanische Tastaturen gegenüber Membrantastaturen.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "keyboard",
+            "mechanical",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die IT-Abteilung genehmigt nur Laptops mit mindestens 16 GB RAM für Entwickler.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "laptop",
+            "ram",
+            "requirement"
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Der Standard-Beschaffungszyklus für Hardware beträgt 3 Jahre.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "procurement"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "procurement",
+            "cycle",
+            "hardware"
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt Noise-Cancelling-Kopfhörer für Videokonferenzen.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "headphones",
+            "noise-cancelling",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Genehmigte Softwarelizenzen umfassen Microsoft 365, Adobe Creative Cloud und JetBrains IDEs.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "licenses",
+            "software",
+            "approved"
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt eine Dockingstation mit Thunderbolt 4-Anschluss.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "dock",
+            "thunderbolt",
+            "connectivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die maximale Budgetgrenze für einen Entwickler-Laptop beträgt 2.500 Euro.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "finance"
+        },
+        "custom-category": {
+          "stringValue": "budget"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "budget",
+            "laptop",
+            "limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt ein ergonomisches Mauspad mit Handgelenkstütze.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "mousepad",
+            "ergonomic",
+            "accessories"
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Alle neuen Geräte müssen vor der Bereitstellung vom IT-Sicherheitsteam genehmigt werden.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "security",
+            "approval",
+            "devices"
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt einen höhenverstellbaren Schreibtisch für das Home-Office.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "furniture"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "desk",
+            "standing",
+            "home-office"
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die unterstützten Android-Versionen für die mobile App sind Android 13 und Android 14.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "compatibility"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "android",
+            "mobile",
+            "compatibility"
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt eine Webcam mit 4K-Auflösung für Präsentationen.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "webcam",
+            "4k",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Der genehmigte Cloud-Speicheranbieter ist AWS S3 für alle Projektdateien.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "aws",
+            "s3",
+            "storage"
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt Visual Studio Code als primären Code-Editor.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vscode",
+            "editor",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die Mindestanforderung für SSD-Speicher bei Entwickler-Laptops beträgt 512 GB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "requirement"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "ssd",
+            "storage",
+            "requirement"
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt einen zweiten Monitor im Hochformat für die Code-Überprüfung.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "portrait",
+            "code-review"
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "VPN-Software muss auf allen Firmengeräten für den Fernzugriff installiert sein.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vpn",
+            "security",
+            "remote-access"
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt ein USB-C-Hub mit mehreren Anschlüssen für die Konnektivität.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "usb-c",
+            "hub",
+            "connectivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die genehmigte Antivirensoftware für alle Unternehmensgeräte ist CrowdStrike Falcon.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "antivirus",
+            "crowdstrike",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt eine beleuchtete Tastatur für die Arbeit bei schlechten Lichtverhältnissen.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "keyboard",
+            "backlit",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere dispositivos inalámbricos sobre dispositivos con cable, como un ratón inalámbrico.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "wireless",
+            "mouse",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere el correo electrónico como canal de notificación sobre los SMS.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "communication"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "email",
+            "notification",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Según la política de TI, el sistema operativo preferido es MacOS sobre Windows.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "macos",
+            "policy",
+            "operating-system"
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Para la aplicación, las versiones de iOS compatibles incluyen iOS24 e iOS25.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "compatibility"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "ios",
+            "mobile",
+            "compatibility"
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere un monitor de 27 pulgadas sobre uno de 24 pulgadas para el desarrollo de software.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "display",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere teclados mecánicos sobre teclados de membrana.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "keyboard",
+            "mechanical",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 32,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El departamento de TI solo aprueba portátiles con un mínimo de 16 GB de RAM para desarrolladores.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "laptop",
+            "ram",
+            "requirement"
+          ]
+        }
+      }
+    },
+    {
+      "id": 33,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El ciclo estándar de adquisición de hardware es de 3 años.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "procurement"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "procurement",
+            "cycle",
+            "hardware"
+          ]
+        }
+      }
+    },
+    {
+      "id": 34,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere auriculares con cancelación de ruido para videoconferencias.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "headphones",
+            "noise-cancelling",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 35,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Las licencias de software aprobadas incluyen Microsoft 365, Adobe Creative Cloud y JetBrains IDEs.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "licenses",
+            "software",
+            "approved"
+          ]
+        }
+      }
+    },
+    {
+      "id": 36,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere una estación de acoplamiento con conexión Thunderbolt 4.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "dock",
+            "thunderbolt",
+            "connectivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 37,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El límite máximo de presupuesto para un portátil de desarrollador es de 2.500 euros.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "finance"
+        },
+        "custom-category": {
+          "stringValue": "budget"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "budget",
+            "laptop",
+            "limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": 38,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere una alfombrilla de ratón ergonómica con reposamuñecas.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "mousepad",
+            "ergonomic",
+            "accessories"
+          ]
+        }
+      }
+    },
+    {
+      "id": 39,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Todos los dispositivos nuevos deben ser aprobados por el equipo de seguridad de TI antes de su implementación.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "security",
+            "approval",
+            "devices"
+          ]
+        }
+      }
+    },
+    {
+      "id": 40,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere un escritorio de altura ajustable para trabajar desde casa.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "furniture"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "desk",
+            "standing",
+            "home-office"
+          ]
+        }
+      }
+    },
+    {
+      "id": 41,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Las versiones de Android compatibles para la aplicación móvil son Android 13 y Android 14.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "compatibility"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "android",
+            "mobile",
+            "compatibility"
+          ]
+        }
+      }
+    },
+    {
+      "id": 42,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere una cámara web con resolución 4K para presentaciones.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "webcam",
+            "4k",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 43,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El proveedor de almacenamiento en la nube aprobado es AWS S3 para todos los archivos del proyecto.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "aws",
+            "s3",
+            "storage"
+          ]
+        }
+      }
+    },
+    {
+      "id": 44,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere Visual Studio Code como editor de código principal.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vscode",
+            "editor",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 45,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El requisito mínimo de almacenamiento SSD para portátiles de desarrollador es de 512 GB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "requirement"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "ssd",
+            "storage",
+            "requirement"
+          ]
+        }
+      }
+    },
+    {
+      "id": 46,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere un segundo monitor en orientación vertical para revisión de código.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "portrait",
+            "code-review"
+          ]
+        }
+      }
+    },
+    {
+      "id": 47,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El software VPN debe estar instalado en todos los dispositivos de la empresa para acceso remoto.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vpn",
+            "security",
+            "remote-access"
+          ]
+        }
+      }
+    },
+    {
+      "id": 48,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere un concentrador USB-C con múltiples puertos para conectividad.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "usb-c",
+            "hub",
+            "connectivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 49,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El software antivirus aprobado para todos los dispositivos corporativos es CrowdStrike Falcon.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "antivirus",
+            "crowdstrike",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 50,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere un teclado retroiluminado para trabajar en condiciones de poca luz.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "keyboard",
+            "backlit",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 51,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers wireless devices over wired devices, such as a wireless mouse.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "wireless",
+            "mouse",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 52,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers email as the notification channel over SMS.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "communication"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "email",
+            "notification",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 53,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "According to IT policy, the preferred operating system is MacOS over Windows.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "macos",
+            "policy",
+            "operating-system"
+          ]
+        }
+      }
+    },
+    {
+      "id": 54,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "For the application, supported iOS versions include iOS24 and iOS25.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "compatibility"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "ios",
+            "mobile",
+            "compatibility"
+          ]
+        }
+      }
+    },
+    {
+      "id": 55,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a 27-inch monitor over a 24-inch monitor for software development.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "display",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 56,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers mechanical keyboards over membrane keyboards.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "keyboard",
+            "mechanical",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 57,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The IT department only approves laptops with a minimum of 16 GB RAM for developers.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "laptop",
+            "ram",
+            "requirement"
+          ]
+        }
+      }
+    },
+    {
+      "id": 58,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The standard hardware procurement cycle is 3 years.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "procurement"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "procurement",
+            "cycle",
+            "hardware"
+          ]
+        }
+      }
+    },
+    {
+      "id": 59,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers noise-cancelling headphones for video conferences.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "headphones",
+            "noise-cancelling",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 60,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Approved software licenses include Microsoft 365, Adobe Creative Cloud, and JetBrains IDEs.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "licenses",
+            "software",
+            "approved"
+          ]
+        }
+      }
+    },
+    {
+      "id": 61,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a docking station with Thunderbolt 4 connectivity.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "dock",
+            "thunderbolt",
+            "connectivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 62,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The maximum budget limit for a developer laptop is 2,500 dollars.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "finance"
+        },
+        "custom-category": {
+          "stringValue": "budget"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "budget",
+            "laptop",
+            "limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": 63,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers an ergonomic mouse pad with wrist support.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "mousepad",
+            "ergonomic",
+            "accessories"
+          ]
+        }
+      }
+    },
+    {
+      "id": 64,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All new devices must be approved by the IT security team before deployment.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "security",
+            "approval",
+            "devices"
+          ]
+        }
+      }
+    },
+    {
+      "id": 65,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a height-adjustable desk for the home office.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "furniture"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "desk",
+            "standing",
+            "home-office"
+          ]
+        }
+      }
+    },
+    {
+      "id": 66,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Supported Android versions for the mobile app are Android 13 and Android 14.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "compatibility"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "android",
+            "mobile",
+            "compatibility"
+          ]
+        }
+      }
+    },
+    {
+      "id": 67,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a webcam with 4K resolution for presentations.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "webcam",
+            "4k",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 68,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The approved cloud storage provider is AWS S3 for all project files.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "aws",
+            "s3",
+            "storage"
+          ]
+        }
+      }
+    },
+    {
+      "id": 69,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Visual Studio Code as the primary code editor.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vscode",
+            "editor",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 70,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The minimum SSD storage requirement for developer laptops is 512 GB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "requirement"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "ssd",
+            "storage",
+            "requirement"
+          ]
+        }
+      }
+    },
+    {
+      "id": 71,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a second monitor in portrait orientation for code review.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "portrait",
+            "code-review"
+          ]
+        }
+      }
+    },
+    {
+      "id": 72,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "VPN software must be installed on all company devices for remote access.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vpn",
+            "security",
+            "remote-access"
+          ]
+        }
+      }
+    },
+    {
+      "id": 73,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a USB-C hub with multiple ports for connectivity.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "usb-c",
+            "hub",
+            "connectivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 74,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The approved antivirus software for all corporate devices is CrowdStrike Falcon.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "antivirus",
+            "crowdstrike",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 75,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers a backlit keyboard for working in low-light conditions.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "keyboard",
+            "backlit",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 76,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The company uses Slack as the primary internal communication platform.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "communication"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "slack",
+            "communication",
+            "platform"
+          ]
+        }
+      }
+    },
+    {
+      "id": 77,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers dark mode in all applications when available.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "dark-mode",
+            "ui",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 78,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All code repositories must be hosted on GitHub Enterprise.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "github",
+            "repository",
+            "policy"
+          ]
+        }
+      }
+    },
+    {
+      "id": 79,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers automated build notifications in Slack over email.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "communication"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "notifications",
+            "slack",
+            "ci-cd"
+          ]
+        }
+      }
+    },
+    {
+      "id": 80,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The standard CI/CD pipeline uses GitHub Actions for all projects.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "github-actions",
+            "ci-cd",
+            "pipeline"
+          ]
+        }
+      }
+    },
+    {
+      "id": 81,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers weekly one-on-one meetings with their manager.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "management"
+        },
+        "custom-category": {
+          "stringValue": "meetings"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "one-on-one",
+            "meetings",
+            "weekly"
+          ]
+        }
+      }
+    },
+    {
+      "id": 82,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All production deployments require approval from at least two team members.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "deployment",
+            "approval",
+            "production"
+          ]
+        }
+      }
+    },
+    {
+      "id": 83,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers to receive meeting reminders 15 minutes before the scheduled time.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "meetings"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "reminders",
+            "calendar",
+            "meetings"
+          ]
+        }
+      }
+    },
+    {
+      "id": 84,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The company observes a no-meeting Wednesday policy for focused work.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "HR"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "no-meetings",
+            "focus-time",
+            "policy"
+          ]
+        }
+      }
+    },
+    {
+      "id": 85,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers using Docker containers for local development environments.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "docker",
+            "containers",
+            "development"
+          ]
+        }
+      }
+    },
+    {
+      "id": 86,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All sensitive data must be encrypted at rest and in transit.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "encryption",
+            "security",
+            "data-protection"
+          ]
+        }
+      }
+    },
+    {
+      "id": 87,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Python 3.12 for new backend projects.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "python",
+            "backend",
+            "programming"
+          ]
+        }
+      }
+    },
+    {
+      "id": 88,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The approved database solutions are PostgreSQL and DynamoDB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "postgresql",
+            "dynamodb",
+            "database"
+          ]
+        }
+      }
+    },
+    {
+      "id": 89,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers TypeScript over JavaScript for frontend development.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "typescript",
+            "frontend",
+            "programming"
+          ]
+        }
+      }
+    },
+    {
+      "id": 90,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Code coverage must be at least 80% for all new features.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "testing",
+            "coverage",
+            "quality"
+          ]
+        }
+      }
+    },
+    {
+      "id": 91,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers async/await patterns over callbacks for asynchronous code.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "async",
+            "programming",
+            "patterns"
+          ]
+        }
+      }
+    },
+    {
+      "id": 92,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The company uses Jira for project management and issue tracking.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "jira",
+            "project-management",
+            "tracking"
+          ]
+        }
+      }
+    },
+    {
+      "id": 93,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Confluence for documentation over Google Docs.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "confluence",
+            "documentation",
+            "preference"
+          ]
+        }
+      }
+    },
+    {
+      "id": 94,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Sprint duration is two weeks with retrospectives on the last day.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "process"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "agile",
+            "sprint",
+            "retrospective"
+          ]
+        }
+      }
+    },
+    {
+      "id": 95,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers to work from home on Mondays and Fridays.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "work-schedule"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "remote-work",
+            "hybrid",
+            "schedule"
+          ]
+        }
+      }
+    },
+    {
+      "id": 96,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The company provides a monthly learning stipend of 100 dollars.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "HR"
+        },
+        "custom-category": {
+          "stringValue": "benefits"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "learning",
+            "stipend",
+            "benefits"
+          ]
+        }
+      }
+    },
+    {
+      "id": 97,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers to use the Pomodoro technique for time management.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "productivity"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "pomodoro",
+            "time-management",
+            "productivity"
+          ]
+        }
+      }
+    },
+    {
+      "id": 98,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All API endpoints must follow RESTful design principles.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "standards"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "api",
+            "rest",
+            "standards"
+          ]
+        }
+      }
+    },
+    {
+      "id": 99,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers using Git rebase over merge for feature branches.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "git",
+            "rebase",
+            "version-control"
+          ]
+        }
+      }
+    },
+    {
+      "id": 100,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The on-call rotation follows a weekly schedule with handoff on Mondays.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "process"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "on-call",
+            "rotation",
+            "schedule"
+          ]
+        }
+      }
+    },
+    {
+      "id": 101,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt Slack über Microsoft Teams für die Team-Kommunikation.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "communication"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "slack",
+            "teams",
+            "communication"
+          ]
+        }
+      }
+    },
+    {
+      "id": 102,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die Standard-Bildschirmauflösung für Entwickler-Monitore beträgt 2560x1440.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "hardware"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "monitor",
+            "resolution",
+            "standard"
+          ]
+        }
+      }
+    },
+    {
+      "id": 103,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt GitLab über GitHub für die Versionskontrolle.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "gitlab",
+            "github",
+            "version-control"
+          ]
+        }
+      }
+    },
+    {
+      "id": 104,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die maximale Anzahl der gleichzeitigen VPN-Verbindungen pro Benutzer beträgt 2.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vpn",
+            "limit",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 105,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt dunkle Themen in allen IDE-Anwendungen.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "dark-mode",
+            "theme",
+            "ide"
+          ]
+        }
+      }
+    },
+    {
+      "id": 106,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Alle Code-Reviews müssen innerhalb von 48 Stunden abgeschlossen werden.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "process"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "code-review",
+            "timeline",
+            "process"
+          ]
+        }
+      }
+    },
+    {
+      "id": 107,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt Python über Java für Backend-Entwicklung.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "python",
+            "java",
+            "backend"
+          ]
+        }
+      }
+    },
+    {
+      "id": 108,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Die genehmigte Container-Plattform ist Amazon EKS für alle Microservices.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "eks",
+            "kubernetes",
+            "containers"
+          ]
+        }
+      }
+    },
+    {
+      "id": 109,
+      "language": "German",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "Der Benutzer bevorzugt Confluence für die Dokumentation über SharePoint.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "confluence",
+            "documentation",
+            "wiki"
+          ]
+        }
+      }
+    },
+    {
+      "id": 110,
+      "language": "German",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Das Standard-Passwort-Ablaufdatum beträgt 90 Tage für alle Unternehmenskonten.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "de-DE"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "password",
+            "expiry",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 111,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere Jira sobre Trello para la gestión de proyectos.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "jira",
+            "trello",
+            "project-management"
+          ]
+        }
+      }
+    },
+    {
+      "id": 112,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El tiempo máximo de inactividad permitido antes del bloqueo automático es de 5 minutos.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "lockout",
+            "inactivity",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 113,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere Docker sobre Podman para la containerización local.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "docker",
+            "podman",
+            "containers"
+          ]
+        }
+      }
+    },
+    {
+      "id": 114,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Las bases de datos PostgreSQL deben tener copias de seguridad cada 6 horas.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "postgresql",
+            "backup",
+            "database"
+          ]
+        }
+      }
+    },
+    {
+      "id": 115,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere TypeScript sobre JavaScript para el desarrollo frontend.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "typescript",
+            "javascript",
+            "frontend"
+          ]
+        }
+      }
+    },
+    {
+      "id": 116,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El límite de almacenamiento para cada repositorio Git es de 5 GB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "git",
+            "storage",
+            "limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": 117,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere reuniones de standup a las 9:30 AM hora local.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "schedule"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "standup",
+            "meeting",
+            "schedule"
+          ]
+        }
+      }
+    },
+    {
+      "id": 118,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Todos los servicios deben tener una disponibilidad mínima del 99.9%.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "sla"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "availability",
+            "sla",
+            "uptime"
+          ]
+        }
+      }
+    },
+    {
+      "id": 119,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere React sobre Vue.js para aplicaciones web.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "react",
+            "vue",
+            "frontend"
+          ]
+        }
+      }
+    },
+    {
+      "id": 120,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "La cobertura mínima de pruebas unitarias requerida es del 80%.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "quality"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "testing",
+            "coverage",
+            "quality"
+          ]
+        }
+      }
+    },
+    {
+      "id": 121,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere usar Terraform sobre CloudFormation para IaC.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "terraform",
+            "cloudformation",
+            "iac"
+          ]
+        }
+      }
+    },
+    {
+      "id": 122,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "El tiempo de retención de logs en CloudWatch es de 30 días.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "monitoring"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "cloudwatch",
+            "logs",
+            "retention"
+          ]
+        }
+      }
+    },
+    {
+      "id": 123,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere Postman sobre cURL para probar APIs.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "postman",
+            "curl",
+            "api-testing"
+          ]
+        }
+      }
+    },
+    {
+      "id": 124,
+      "language": "Spanish",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Las credenciales de AWS deben rotarse cada 60 días.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "aws",
+            "credentials",
+            "rotation"
+          ]
+        }
+      }
+    },
+    {
+      "id": 125,
+      "language": "Spanish",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "El usuario prefiere DynamoDB sobre MongoDB para bases de datos NoSQL.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "es-ES"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "database"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "dynamodb",
+            "mongodb",
+            "nosql"
+          ]
+        }
+      }
+    },
+    {
+      "id": 126,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers IntelliJ IDEA over Eclipse for Java development.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "intellij",
+            "eclipse",
+            "java-ide"
+          ]
+        }
+      }
+    },
+    {
+      "id": 127,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All production deployments must go through a staging environment first.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "deployment"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "staging",
+            "deployment",
+            "process"
+          ]
+        }
+      }
+    },
+    {
+      "id": 128,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Kubernetes over Docker Swarm for orchestration.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "kubernetes",
+            "docker-swarm",
+            "orchestration"
+          ]
+        }
+      }
+    },
+    {
+      "id": 129,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The maximum file upload size for internal applications is 100 MB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "upload",
+            "file-size",
+            "limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": 130,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers GraphQL over REST for API development.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "graphql",
+            "rest",
+            "api"
+          ]
+        }
+      }
+    },
+    {
+      "id": 131,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "AWS Lambda functions must have a maximum timeout of 15 minutes.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "serverless"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "lambda",
+            "timeout",
+            "serverless"
+          ]
+        }
+      }
+    },
+    {
+      "id": 132,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Vim key bindings in all code editors.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "software"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vim",
+            "keybindings",
+            "editor"
+          ]
+        }
+      }
+    },
+    {
+      "id": 133,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All sensitive data must be encrypted at rest using AES-256.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "encryption"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "encryption",
+            "aes256",
+            "data-security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 134,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Datadog over New Relic for application monitoring.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "monitoring"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "datadog",
+            "newrelic",
+            "monitoring"
+          ]
+        }
+      }
+    },
+    {
+      "id": 135,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "CI/CD pipelines must complete within 30 minutes for all microservices.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "cicd"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "cicd",
+            "pipeline",
+            "performance"
+          ]
+        }
+      }
+    },
+    {
+      "id": 136,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers async/await over callbacks for asynchronous code.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "coding-style"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "async",
+            "await",
+            "javascript"
+          ]
+        }
+      }
+    },
+    {
+      "id": 137,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The approved message queue service is Amazon SQS for all applications.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "sqs",
+            "messaging",
+            "queue"
+          ]
+        }
+      }
+    },
+    {
+      "id": 138,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Jest over Mocha for JavaScript testing.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "testing"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "jest",
+            "mocha",
+            "testing"
+          ]
+        }
+      }
+    },
+    {
+      "id": 139,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "API rate limiting is set to 1000 requests per minute per user.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "api"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "rate-limiting",
+            "api",
+            "throttling"
+          ]
+        }
+      }
+    },
+    {
+      "id": 140,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Redis over Memcached for caching solutions.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "caching"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "redis",
+            "memcached",
+            "caching"
+          ]
+        }
+      }
+    },
+    {
+      "id": 141,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Database migrations must be backward compatible for zero-downtime deployments.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "database"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "migration",
+            "backward-compatible",
+            "deployment"
+          ]
+        }
+      }
+    },
+    {
+      "id": 142,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers trunk-based development over long-lived feature branches.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "workflow"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "trunk-based",
+            "branching",
+            "git"
+          ]
+        }
+      }
+    },
+    {
+      "id": 143,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The standard CPU allocation for EKS pods is 0.5 vCPU minimum.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "infrastructure"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "eks",
+            "cpu",
+            "resources"
+          ]
+        }
+      }
+    },
+    {
+      "id": 144,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers conventional commits format for all commit messages.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "workflow"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "conventional-commits",
+            "git",
+            "standards"
+          ]
+        }
+      }
+    },
+    {
+      "id": 145,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "All public APIs must have OpenAPI 3.0 documentation.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "documentation"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "openapi",
+            "documentation",
+            "api"
+          ]
+        }
+      }
+    },
+    {
+      "id": 146,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Prometheus over CloudWatch for metrics collection.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "monitoring"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "prometheus",
+            "cloudwatch",
+            "metrics"
+          ]
+        }
+      }
+    },
+    {
+      "id": 147,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "Security vulnerabilities must be patched within 24 hours for critical severity.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "security"
+        },
+        "custom-category": {
+          "stringValue": "policy"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "vulnerability",
+            "patching",
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "id": 148,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers Prettier over ESLint for code formatting.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "low"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "tooling"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "prettier",
+            "eslint",
+            "formatting"
+          ]
+        }
+      }
+    },
+    {
+      "id": 149,
+      "language": "English",
+      "strategy": "semanticMemoryStrategy",
+      "namespace": "/actors/{actorId}/facts/",
+      "content": "The default memory allocation for Lambda functions is 512 MB.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "medium"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "IT"
+        },
+        "custom-category": {
+          "stringValue": "serverless"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "lambda",
+            "memory",
+            "configuration"
+          ]
+        }
+      }
+    },
+    {
+      "id": 150,
+      "language": "English",
+      "strategy": "userPreferenceMemoryStrategy",
+      "namespace": "/users/{actorId}/preferences/",
+      "content": "The user prefers GitHub Actions over Jenkins for CI/CD pipelines.",
+      "metadata": {
+        "custom-source": {
+          "stringValue": "sample-import-v2"
+        },
+        "custom-priority": {
+          "stringValue": "high"
+        },
+        "custom-language": {
+          "stringValue": "en-US"
+        },
+        "custom-department": {
+          "stringValue": "engineering"
+        },
+        "custom-category": {
+          "stringValue": "cicd"
+        },
+        "custom-channel": {
+          "stringValue": "batch-import"
+        },
+        "custom-tags": {
+          "stringListValue": [
+            "github-actions",
+            "jenkins",
+            "cicd"
+          ]
+        }
+      }
+    }
+  ]
+}
